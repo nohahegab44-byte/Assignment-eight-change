@@ -1,0 +1,415 @@
+
+   @media (max-width: 576px) {
+    nav { 
+        padding-block: 8px; 
+        padding-inline: 1%; 
+    }
+    .uten { 
+        margin:10px; 
+        padding-inline:12px; 
+    }
+    .title-h { 
+        font-size: 18px !important; 
+    }
+    .title-p { 
+        font-size: 12px !important;
+     }
+    .icons-img-nav {
+         display: none !important; 
+        }
+    #menu-btn { 
+        display: block; 
+    }
+    #mobile-menu{
+        top:80px;
+    }
+    .my-container {
+    padding-left: 0;
+    padding-right: 0;
+    margin-top:30%;
+  }
+  .mycard { 
+    width:100%; 
+    padding:0; 
+    margin:0; 
+  }
+  .menu-data{
+    margin-top:25%;
+  }
+.asian{
+  left:70px;
+  top:35px;
+}
+.easy{
+  top:35px;
+}
+.bookmark-card{
+   top:5px;
+   right:20%;
+   padding:10px;
+}
+.share-card{
+     top:5px;
+    right:20px;
+    padding:10px;
+}
+.title-card h3{
+font-size:20px;
+}
+.title-card p{
+font-size:13px;
+color:#656c77;
+}
+.exten{
+    padding-top:10px;
+    padding-bottom:0px;
+    padding-left:15px;
+    margin-bottom:10px;
+    line-height: 1.5;
+    margin-right:20px
+}
+.nav-underline{
+    margin-left:2%;
+    font-size:12px !important; 
+    margin-right:5px;
+}
+.nav-link{
+    margin-inline:2px;
+}
+.tab-content{
+  margin-right:30px;
+}
+.button-card{
+  padding-block:11px;
+  padding-inline:11px;
+}
+/* --------------img--------------- */
+
+  .mycard {
+    width: 100%;  
+    padding: 0;   
+    margin: 0;    
+  }
+
+  .card-img {
+    height: 400px;      
+    width: 100%; 
+    border-bottom-left-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;  
+  }
+.star-num {
+  padding: 6px 9px;
+  border-radius: 25px;
+  -webkit-border-radius: 25px;
+  -moz-border-radius: 25px;
+  -ms-border-radius: 25px;
+  -o-border-radius: 25px;
+}
+.star-icon{
+    color:#fdc700;
+    margin-right:7px;
+    margin-left:5px;
+}
+.num{
+    margin-right:7px;
+    font-weight: 600;
+     font-size:15px;
+}
+.num-reviews{
+   font-size:13px;
+}
+}
+  /* ========================================================== */
+@media (min-width: 577px) and (max-width: 768px){
+   
+    .uten {
+      margin:10px;
+      padding-inline:12px;
+    }
+    .title-h {
+        font-size: 18px !important;
+    }
+    .title-p {
+        font-size: 12px !important;
+    }
+     
+   .icons-img-nav {
+         display: none !important; 
+        }
+    #menu-btn { 
+        display: block; 
+    }
+ #mobile-menu{
+        top:70px;
+    }
+    
+    .my-container{
+    margin-top:20%;
+}
+    /* --------------img--------------- */
+  .mycard {
+    width: 100%;  
+    padding: 0;   
+    margin: 0;   
+  }
+
+  .card-img {
+    height: 400px;      
+    width: 100%;         
+  }
+  .menu-data{
+    margin-top:20%;
+  }
+.asian{
+  left:80px;
+  top:60px;
+}
+.easy{
+  top:60px;
+}
+.bookmark-card{
+   top:5px;
+   right:13%;
+   padding:10px;
+}
+.share-card{
+     top:5px;
+    right:20px;
+    padding:10px;
+}
+.title-card h3{
+font-size:25px;
+}
+.title-card p{
+font-size:15px;
+color:#656c77;
+}
+.exten{
+    padding-top:10px;
+    padding-bottom:0px;
+    padding-left:15px;
+    margin-bottom:10px;
+    line-height: 1.5;
+    margin-right:20px
+}
+.nav-underline{
+    margin-left:5%;
+    font-size:15px !important; 
+}
+.nav-link{
+    margin-inline:2px;
+}
+.tab-content{
+  margin-right:30px;
+}
+.button-card{
+  padding-block:11px;
+  padding-inline:11px;
+}
+}
+
+/* ======================================================== */
+@media (min-width: 769px) and (max-width: 840px) {
+    .uten {
+      margin:10px;
+      padding-inline:12px;
+    }
+    .title-h {
+        font-size: 18px !important;
+    }
+    .title-p {
+        font-size: 12px !important;
+    }
+     
+    .icons-img-nav {
+        display: flex !important;
+        margin-left:40%;
+    }
+   .card-caption{ width:50% !important; }
+    #menu-btn {
+        display: none !important;
+    }
+    #mobile-menu{
+        display:none !important;
+      
+    }
+   .bookmark-nav,.clock-nav,.gear-nav{
+    margin-inline:5px; 
+}
+
+  .my-container{
+    margin-top:15%;
+}
+.mycard {
+    width: 100%;  
+    padding: 0;   
+    margin: 0;   
+  }
+
+  .card-img {
+    height: 400px;      
+    width: 100%;         
+  }
+  .menu-data{
+    margin-top:20%;
+  }
+.asian{
+  left:80px;
+  top:60px;
+}
+.easy{
+  top:60px;
+}
+.bookmark-card{
+   top:5px;
+   right:13%;
+   padding:10px;
+}
+.share-card{
+     top:5px;
+    right:20px;
+    padding:10px;
+}
+.title-card h3{
+font-size:25px;
+}
+.title-card p{
+font-size:15px;
+color:#656c77;
+}
+.exten{
+    padding-top:10px;
+    padding-bottom:0px;
+    padding-left:15px;
+    margin-bottom:10px;
+    line-height: 1.5;
+    margin-right:20px
+}
+.nav-underline{
+    margin-left:5%;
+    font-size:15px !important; 
+}
+.nav-link{
+    margin-inline:2px;
+}
+.tab-content{
+  margin-right:30px;
+}
+.button-card{
+  padding-block:11px;
+  padding-inline:11px;
+}
+}
+@media (min-width: 840px) and (max-width: 1113px){
+  .my-container{
+    margin-top:15% !important;
+}
+.menu-data{
+    margin-top:20%;
+  }
+.asian{
+  left:80px;
+  top:30px !important;
+}
+.easy{
+  left:5;
+  top:30px;
+}
+.bookmark-card{
+   top:5%;
+   right:20%;
+   padding:10px;
+}
+.share-card{
+     top:5%;
+    right:20px;
+    padding:10px;
+}
+.title-card h3{
+font-size:25px;
+}
+.title-card p{
+font-size:15px;
+color:#656c77;
+}
+.exten{
+    padding-top:10px;
+    padding-bottom:0px;
+    padding-left:15px;
+    margin-bottom:10px;
+    line-height: 1.5;
+    margin-right:20px
+}
+.nav-underline{
+    margin-left:5%;
+    font-size:11px !important; 
+}
+.nav-link{
+    margin-inline:2px;
+}
+.tab-content{
+  margin-right:30px;
+}
+.card-img {
+    height: 150vh !important;      
+    width: 100%;         
+  }
+.button-card{
+  padding-block:11px;
+  padding-inline:11px;
+}
+#mobile-menu{
+        display:none !important;
+    }
+    .my-container{
+    margin-top:10%;
+}
+}
+
+
+/* ====================================================== */
+  @media (min-width: 1113px) and (max-width: 2400px) {
+    #mobile-menu{
+        display:none !important;
+    }
+    .my-container{
+    margin-top:10%;
+}
+.menu-data{
+    margin-top:12%;
+  }
+.asian{
+  left:10%;
+  top:30px !important;
+}
+.easy{
+  left:2%;
+  top:30px;
+}
+.bookmark-card{
+   right:12%;
+   padding:15px;
+}
+.share-card{
+    right:20px;
+    padding:15px;
+}
+.exten{
+    padding-top:10px;
+    padding-bottom:0px;
+    padding-left:15px;
+    margin-bottom:10px;
+    line-height: 1.5;
+    margin-right:20px
+}
+.tab-content{
+  margin-right:30px;
+}
+.card-img {
+    height: 110vh !important;      
+    width: 100%;         
+  }
+
+  }
+/* ====================================================== */
+

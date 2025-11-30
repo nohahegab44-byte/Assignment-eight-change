@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>What's For Dinner</title>
+        <link rel="shortcut icon" href="images/favicon.png">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet"href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+         <link rel="stylesheet" href="css/index.css">
+          <link rel="stylesheet" href="css/media-query.css">
+    </head>
+    <body> 
+      <header>
+        <nav class="d-flex flex-wrap position-fixed ">
+
+          <div class="icon-title d-flex flex-wrap">
+          <span class="uten"><i class="fa-solid fa-utensils"></i></span>
+          <div class="title">
+            <h1 class="title-h">What's For Dinner</h1>
+            <p class="title-p">Your daily meal inspiration</p>
+          </div>
+          </div>
+          
+          <div class="icons-img-nav d-flex flex-wrap">
+            <div class="span-nav">
+            <span class="bookmark-nav"><i class="fa-solid fa-bookmark"></i></span>
+            <span class="clock-nav"><i class="fa-solid fa-clock-rotate-left"></i></span>
+            <span class="gear-nav"><i class="fa-solid fa-gear"></i></span>
+            </div>
+            <div class="img-nav">
+              <img src="images/avatar-4.jpg" alt="image">
+            </div>
+          </div>
+         <!----------------mobile ----------------------------->
+    <!-- icon-mobile -->
+  <div id="menu-btn">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+
+  <!-- menu-mobile -->
+  <div id="mobile-menu">
+      <span class="bookmark-nav"><i class="fa-solid fa-bookmark"></i> Saved Recipes</span>
+      <span class="clock-nav"><i class="fa-solid fa-clock-rotate-left"></i> Recent</span>
+      <span class="gear-nav"><i class="fa-solid fa-gear"></i> Settings</span>
+   <div id="menu-profile">
+  <img src="images/avatar-4.jpg" class="menu-img" alt="profile"> 
+  <span>Profile</span>
+</div>
+  </div>
+  </nav>    
+</header>
+<!-- ===========================main============================================ -->
+<main>
+  <div class="my-container position-relative">
+  <div class="all-cards row">
+    <div class="mycard col-12 col-sm-5">
+      <div class="inner">
+
+        <div class="card-img" id="card-img">
+          <div class="star-num d-flex flex-wrap position-absolute">
+           <span class="star-icon" id="star-icon"><i class="fa-solid fa-star"></i></span>
+           <span class="num" id="num">4.5</span>
+           <span class="num-reviews" id="num-reviews">(324 reviews)</span>
+         </div>
+
+         <div class="icons-min d-flex flex-wrap justify-content-around">
+          <div class="icon1">
+            <span class="icon-icon1" id="icon1"><i class="fa-solid fa-clock"></i></span>
+            <div class="prag">
+            <p class="p-prep" id="p-prep">Prep Time</p>
+            <p class="p-min" id="p-min">15 min</p>
+            </div>
+          </div>
+          <div class="icon2">
+            <span class="icon-icon2" id="icon2"><i class="fa-solid fa-fire-burner"></i></span>
+            <div class="prag">
+            <p class="p-prep" id="cook">Cook Time</p>
+            <p class="p-min" id="pra-min">15 min</p>
+            </div>
+          </div>
+          <div class="icon3">
+            <span class="icon-icon3" id="icon3"><i class="fa-solid fa-users"></i></span>
+            <div class="prag">
+            <p class="p-prep" id="serving">Servings</p>
+            <p class="p-min" id="prag-min">4 people</p>
+            </div>
+          </div>
+         </div>
+        </div>
+      </div>
+      
+    </div>
+
+    <div class="mycard col-12 col-sm-7  cardcaption">
+      <div class="inner">
+        <div class="menu-data ">
+          <span class="easy" id="easy">Easy</span>
+          <span class="asian" id="asian">Asian</span>
+          <span class="bookmark-card"><i class="fa-solid fa-bookmark"></i> </span>
+          <span class="share-card"><i class="fa-solid fa-share-nodes"></i></span>
+         
+          <div class="title-card-span">
+            <div class="title-card">
+              <h3 id="title">Chicken Stir-Fry</h3>
+              <p id="pragraph">Quick and healthy stir-fry with colorful vegetables</p>
+            </div>
+          </div>
+          <div class="exten" id="exten">
+            <span class="triangle"><i class="fa-solid fa-triangle-exclamation"></i></span>
+            <div>
+              <h4>Extended Preparation Time</h4>
+              <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+            </div>
+
+          </div>
+
+           <!-- Navbar -->
+           
+<ul class="nav nav-underline mb-3 nav-slider " role="tablist">
+
+  <li class="nav-item">
+    <a class="nav-link active" data-bs-toggle="tab" href="#ingredients" role="tab"><i class="fa-solid fa-list"></i> Ingredients</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" data-bs-toggle="tab" href="#instructions" role="tab"><i class="fa-solid fa-book-open"></i> Instructions</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" data-bs-toggle="tab" href="#nutrition" role="tab"><i class="fa-solid fa-chart-pie"></i> Nutrition</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" data-bs-toggle="tab" href="#chef-tips" role="tab"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</a>
+  </li>
+</ul>
+<div class="tab-content">
+<div id="ingredients" class="tab-pane fade show active ">
+   <div class="all-items row g-4 ">
+    <div class="my-item  col-12 col-sm-12 col-md-12 col-lg-12">
+      <div class="inner numbers">
+        <div class="number-cap">
+        <span id="one">1</span>
+        <p id="n_o">500g chicken breast, sliced</p>
+        </div>
+        <div class="number-cap">
+        <span id="two">2</span>
+        <p id="n_t">2 bell peppers, sliced</p>
+        </div>
+        <div class="number-cap">
+        <span id="tree">3</span>
+        <p id="n_th">1 broccoli head, florets</p>
+        </div>
+        <div class="number-cap">
+        <span id="four">4</span>
+        <p id="n_fo">2 carrots, julienned</p>
+        </div>
+        <div class="number-cap">
+        <span id="five">5</span>
+        <p id="n_fi">3 tablespoons soy sauce</p>
+        </div>
+        <div class="number-cap">
+        <span id="six">6</span>
+        <p id="n_si">2 tablespoons oyster sauce</p>
+        </div>
+        <div class="number-cap"id="item7">
+        <span id="seven">7</span>
+        <p id="n_se">1 tablespoon sesame oil</p>
+        </div>
+        <div class="number-cap" id="item8">
+        <span id="eight">8</span>
+        <p id="n_ei">2 cloves garlic, minced</p>
+        </div>
+        <div class="number-cap" id="item9">
+        <span id="nine">9</span>
+        <p id="n_ni">Fresh ginger, grated</p>
+        </div>
+      </div>
+      </div>  
+     </div>
+     </div>
+  <div id="instructions" class="tab-pane fade  ">
+   <div class="all-items row g-4 ">
+    <div class="my-item  col-12 col-sm-12 col-md-12 col-lg-12">
+      <div class="inner numb">
+        <div class="numb-cap">
+        <span>1</span>
+        <p id="p_mix">Mix soy sauce, oyster sauce, and sesame oil for the sauce.</p>
+        </div>
+        <div class="numb-cap">
+        <span>2</span>
+        <p id="p_heat">Heat wok over high heat with oil. Cook chicken until golden, remove and set aside.</p>
+        </div>
+        <div class="numb-cap">
+        <span>3</span>
+        <p id="p_addoil">Add more oil if needed. Stir-fry garlic and ginger for 30 seconds.</p>
+        </div>
+        <div class="numb-cap">
+        <span>4</span>
+        <p id="p_addve">Add vegetables, starting with hardest ones (carrots, broccoli). Cook for 3-4 minutes.</p>
+        </div>
+        <div class="numb-cap" id="sp-fi">
+        <span>5</span>
+        <p id="p_return">Return chicken to wok, add bell peppers and sauce. Toss for 2 minutes</p>
+        </div>
+        <div class="numb-cap" id="sp-si">
+        <span>6</span>
+        <p id="p_serve">Serve immediately over steamed rice or noodles.</p>
+        </div>
+        
+      </div>
+      </div>  
+     </div>
+     </div>
+ <div id="nutrition" class="tab-pane fade  ">
+  <div class="all-items row g-4">
+    <div class="innerr">
+
+      
+      <div class="step-row d-flex flex-wrap justify-content-center gap-3 mb-3">
+        <div class="m-card d-flex flex-column align-items-start">
+           <div class="number-text">
+           <span class="firee"><i class="fa-solid fa-fire"></i></span>
+           <p class="cal">Calories</p>
+           <p class="kcel" id="fir">320 kcal</p>
+           </div>
+        </div>
+        <div class="m-card d-flex flex-column align-items-start">
+          <div class="number-text">
+           <span class="dumble"><i class="fa-solid fa-dumbbell"></i></span>
+           <p class="pro">Protein</p>
+           <p class="g1" id="dum">34g</p>
+           </div>
+        </div>
+      </div>
+
+      
+      <div class="step-row d-flex flex-wrap justify-content-center gap-3 mb-3">
+        <div class="m-card d-flex flex-column align-items-start">
+           <div class="number-text">
+           <span class="wheat"><i class="fa-solid fa-wheat-awn"></i></span>
+           <p class="car">Carbohydrates</p>
+           <p class="kcel" id="whe">18g</p>
+           </div>
+        </div>
+        <div class="m-card d-flex flex-column align-items-start">
+         <div class="number-text">
+           <span class="drop"><i class="fa-solid fa-droplet"></i></span>
+           <p class="Fat">Fat</p>
+           <p class="kcel" id="dro">12g</p>
+           </div>
+        </div>
+      </div>
+
+      
+      <div class="step-row d-flex flex-wrap justify-content-center gap-3 mb-3">
+         <div class="m-card d-flex flex-column align-items-start">
+           <div class="number-text">
+           <span class="seed"><i class="fa-solid fa-seedling"></i></span>
+           <p class="fib">Fiber</p>
+           <p class="kcel" id="fib">5g</p>
+           </div>
+        </div>
+        <div class="m-card d-flex flex-column align-items-start">
+          <div class="number-text">
+           <span class="cube"><i class="fa-solid fa-cube"></i></span>
+           <p class="sod">Sodium</p>
+           <p class="kcel" id="sodi">840mg</p>
+           </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+      </div>
+<div id="chef-tips" class="tab-pane fade  ">
+   <div class="all-items row g-4 ">
+    <div class="my-item  col-12 col-sm-12 col-md-12 col-lg-12">
+       
+        <div class="mark-cap">
+        <span><i class="fa-solid fa-check"></i></span>
+        <p id="p_cut">Cut all ingredients before starting to cook</p>
+        </div>
+        <div class="mark-cap">
+        <span><i class="fa-solid fa-check"></i></span>
+        <p id="p_keep">Keep heat high for authentic stir-fry texture</p>
+        </div>
+        <div class="mark-cap">
+        <span><i class="fa-solid fa-check"></i></span>
+        <p id="p_don">Don't overcrowd the wok or vegetables will steam</p>
+        </div>
+        <div class="mark-cap">
+        <span><i class="fa-solid fa-check"></i></span>
+        <p id="p_addcash">Add cashews or peanuts for extra crunch</p>
+        </div>
+      </div>
+      </div>  
+
+  
+      </div>
+      </div>
+      <button type="button" class="button-card" id="change-recipe"><i class="fa-solid fa-arrows-rotate"></i> Try Another Recipe</button>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+</main>
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+       <script src="js/index.js"></script>
+    </body>
+</html>
